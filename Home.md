@@ -1,1 +1,1 @@
-Welcome to the sdk wiki!
+Welcome to the SDK wiki.
